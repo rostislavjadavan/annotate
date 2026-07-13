@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.github
+.vercel
+*.local
+.DS_Store
+Dockerfile
+.dockerignore
+README.md
