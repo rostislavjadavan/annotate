@@ -2,6 +2,8 @@
 
 Yet another annotate application — a fast, **100% client-side** image annotation tool. Paste a screenshot, mark it up with text / rectangles / arrows / lines, then copy the result straight back to your clipboard for Slack, Linear, etc. Nothing is uploaded anywhere.
 
+![Annotate screenshot](screenshot.png)
+
 ## Flow
 
 1. Take a screenshot (to clipboard).
